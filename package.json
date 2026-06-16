@@ -14,7 +14,7 @@
     "@react-native-community/async-storage": "^1.6.2",
     "babel-plugin-transform-remove-console": "^6.9.4",
     "react": "16.9.0",
-    "react-native": "0.61.1",
+    "react-native": "0.69.12",
     "react-native-anchor-carousel": "^3.1.1",
     "react-native-extra-dimensions-android": "^1.2.5",
     "react-native-gesture-handler": "^1.5.0",
